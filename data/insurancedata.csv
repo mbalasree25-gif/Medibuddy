@@ -1,0 +1,16 @@
+id,sex,children,smoker,region,charges
+1,male,2,no,southeast,12500.50
+2,female,1,no,northwest,8900.25
+3,male,0,yes,southwest,18500.00
+4,female,3,no,southeast,11200.75
+5,male,1,yes,northwest,20100.50
+6,female,2,no,southeast,9800.00
+7,male,0,no,northeast,7600.25
+8,female,2,yes,southwest,22300.50
+9,male,3,no,northwest,15600.00
+10,female,1,no,southeast,9100.75
+11,male,0,yes,southwest,19200.50
+12,female,2,no,northeast,8500.25
+13,male,1,no,southeast,10300.75
+14,female,3,yes,northwest,21500.00
+15,male,2,no,southeast,11800.50
